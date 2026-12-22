@@ -261,7 +261,7 @@
 		justify-content: center;
 	}
 
-	.mtl-layout-horizontal:not(.mtl-line-hidden) .mtl-item:not(:first-child)::before {
+	.mtl-layout-horizontal .mtl-timeline:not(.mtl-line-hidden) .mtl-item:not(:first-child)::before {
 		content: '';
 		position: absolute;
 		top: calc( var( --mtl-icon-size ) / 2 );
