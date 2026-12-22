@@ -33,9 +33,14 @@ Under the **Timeline Items** section in the Content tab:
 
 Under **Layout** in the Content tab:
 
-- **Layout**: choose Single Column, or Alternating to zig-zag items left/right on desktop (it automatically becomes single-column on mobile/tablet).
+- **Layout**: choose one of:
+  - **Single Column**: a vertical timeline with the line on the left.
+  - **Alternating**: zig-zags items left/right of a centered line on desktop.
+  - **Horizontal**: places items side by side in a row on desktop, connected by a horizontal line. If the items don't fit, the row scrolls sideways. Set each card's width with **Item Width** under Style → Item Spacing.
+
+  Alternating and Horizontal apply on screens 992px and wider; below that, they automatically become a single column (mobile/tablet).
 - **Icon Badge Shape**: Circle or Square.
-- **Connecting Line**: toggle the vertical line on or off.
+- **Connecting Line**: toggle the line between items on or off (in every layout, including Horizontal).
 - **Entrance Animation**: fades and slides items in as they scroll into view. Can be disabled on mobile independently.
 
 ## 6. Styling
@@ -52,7 +57,7 @@ Every visual part of the widget has its own Style tab section:
 | Status Badge | Typography, colors, border, radius, padding |
 | Description | Color, typography, spacing |
 | Button | Typography, normal/hover colors, border, radius, padding, icon spacing |
-| Item Spacing | Vertical gap between timeline entries |
+| Item Spacing | Gap between timeline entries, and Item Width for the Horizontal layout |
 
 All spacing, typography and sizing controls support Elementor's responsive (desktop/tablet/mobile) breakpoints — click the device icon next to a control's label to set a different value per breakpoint.
 
